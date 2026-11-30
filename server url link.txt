@@ -1,0 +1,11 @@
+Run this file in vs code terminal:
+
+ 1.   cd "C:\Users\DELL\OneDrive\Desktop\catgallery360 web\catgallery360" - add this after
+
+  2.    node --no-warnings server.js
+
+
+http://localhost:3000
+
+GMAIL_USER=mohamedanas7408@gmail.com
+GMAIL_APP_PASSWORD=pnpvbalmnpppohea
